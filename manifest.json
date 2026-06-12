@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Block Outlook Ads",
+  "version": "1.0",
+  "description": "Removes the Outlook ad-free advertisement banner",
+  "permissions": ["scripting"],
+  "host_permissions": ["https://outlook.live.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://outlook.live.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
